@@ -20,6 +20,7 @@
 ### 📂 Public Repositories
 
 #### 🚀 Power & Diagnostic Platforms
+* **[power-data-analysis-agent](https://github.com/Shinar-of-Clark/power-data-analysis-agent)** *(2026-DEC)* - Intelligent online monitoring data analysis & AI diagnostic agent for Substation, Transmission & Distribution equipment (CNN/PINN anomaly envelope, bilingual PDF reporting), with [Live Web Demo](https://power-agent.shinarofclark.com) and [Demo Video](https://github.com/Shinar-of-Clark/power-data-analysis-agent/blob/main/video/power-data-analysis-agent-demo.mp4).
 * **[dts-interleaved-super-resolution](https://github.com/Shinar-of-Clark/dts-interleaved-super-resolution)** *(2026-DEC)* - Multi-channel spatial interleaving & Tikhonov deconvolution super-resolution algorithm for Distributed Temperature Sensing (DTS), with [Live Web Demo](https://dts.shinarofclark.com).
 * **[Sheath-Diagnosis-Platform](https://github.com/Shinar-of-Clark/Sheath-Diagnosis-Platform)** - An advanced analysis and AI-driven expert diagnostic system for cable sheath circulating currents.
 * **[PD--Diagnosis-Platform](https://github.com/Shinar-of-Clark/PD--Diagnosis-Platform)** - HE-PDA: A professional diagnostic platform for high-frequency transient signal processing and Partial Discharge (PD) analysis.
